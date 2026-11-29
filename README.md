@@ -141,9 +141,9 @@ Thesis: Graph neural networks for drug–drug interaction prediction
 
 | Recognition | Date | Evidence |
 | --- | --- | --- |
-| AWS Academy Graduate — Cloud Foundations (training badge) | April 2026 | [Credly credential](https://www.credly.com/go/azsgnWeL) |
-| Mentor, Team Syntax Error — AI Innovation Hackathon | July 2026 | [Certificate on portfolio](https://ashiqulislam.vercel.app/#education) |
-| Take-Off Programming Contest — DIU CSE Fest, Participant | 2022 | [Certificate on portfolio](https://ashiqulislam.vercel.app/#education) |
+| AWS Academy Graduate - Cloud Foundations (training badge) | April 2026 | [Credly credential](https://www.credly.com/go/azsgnWeL) |
+| Mentor, Team Syntax Error - AI Innovation Hackathon | July 2026 | [Certificate on portfolio](https://ashiqulislam.vercel.app/#education) |
+| Take-Off Programming Contest - DIU CSE Fest, Participant | 2022 | [Certificate on portfolio](https://ashiqulislam.vercel.app/#education) |
 
 ## Let's Connect
 
