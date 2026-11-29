@@ -37,7 +37,7 @@ I am particularly interested in **applied machine learning, biomedical AI, natur
 
 ## Selected AI & Machine Learning Projects
 
-### INDIGO — Graph Neural Networks for Drug–Drug Interaction Prediction
+### INDIGO - Graph Neural Networks for Drug–Drug Interaction Prediction
 
 **Undergraduate thesis · Graph ML · Biomedical AI**
 
@@ -50,7 +50,7 @@ I am particularly interested in **applied machine learning, biomedical AI, natur
 
 **Evidence:** [Research overview and results](https://ashiqulislam.vercel.app/#work)
 
-### Bengali Sentiment Classification — BanglaBERT
+### Bengali Sentiment Classification - BanglaBERT
 
 **Natural Language Processing · Transformer fine-tuning**
 
@@ -62,7 +62,7 @@ I am particularly interested in **applied machine learning, biomedical AI, natur
 
 **Evidence:** [Project methodology and results](https://ashiqulislam.vercel.app/#work)
 
-### FloraScan — Deep Learning Image Classification
+### FloraScan - Deep Learning Image Classification
 
 **Computer Vision · Transfer Learning · ML Application Development**
 
@@ -74,7 +74,7 @@ I am particularly interested in **applied machine learning, biomedical AI, natur
 
 **Evidence:** [Source code](https://github.com/ASHQEELA/FloraScan) · [Evaluation summary](https://ashiqulislam.vercel.app/#work)
 
-### PredictaGPU — Predictive GPU Failure Detection
+### PredictaGPU - Predictive GPU Failure Detection
 
 **Time-Series ML · Anomaly Detection · Infrastructure Monitoring**
 
@@ -87,7 +87,7 @@ I am particularly interested in **applied machine learning, biomedical AI, natur
 
 ## Software, Systems & Security Engineering
 
-### myshell-py — Published Python Developer Tool
+### myshell-py - Published Python Developer Tool
 
 A Unix-style command interpreter with pipelines, redirection, scripting, control structures, job management, and an interactive learning guide with 13 lessons.
 
@@ -135,7 +135,7 @@ I focus on establishing a baseline, selecting metrics that reflect the actual pr
 
 ## Education & Recognition
 
-**B.Sc. in Computer Science and Engineering** — Daffodil International University, Bangladesh (2022–2026)  
+**B.Sc. in Computer Science and Engineering** - Daffodil International University, Bangladesh (2022–2026)  
 Specialization: Artificial Intelligence and Machine Learning · **CGPA: 3.73/4.00**  
 Thesis: Graph neural networks for drug–drug interaction prediction
 
