@@ -105,11 +105,10 @@ Try it: `pip install myshell-py` · Run: `myshell`
 | Project | Engineering focus | Reported outcome / evidence |
 | --- | --- | --- |
 | **eShakkhor** | Browser-based post-quantum signing with ML-DSA-87, ML-KEM-1024 and WebAssembly | Signing latency under 300 ms · [Portfolio](https://ashiqulislam.vercel.app/#work) |
-| **MedXpert** | Healthcare services, authentication, database-backed workflows and API development | [PHP/MySQL source](https://github.com/ASHQEELA/MedXpert_main_web) · [Web app-php](https://medxpert.infy.click/) · [Web app-ts](https://medxpert-web.mdzikurahman.workers.dev) |
+| **MedXpert** | Healthcare platform for Bangladesh. PHP and MySQL first version, rebuilt in TypeScript with NestJS, Next.js 15, PostgreSQL and Redis | 167 API routes, 193 end-to-end tests, live chat over SSE · [PHP source](https://github.com/ASHQEELA/MedXpert_main_web) · [Live (PHP)](https://medxpert.infy.click/) · [Live (TypeScript)](https://medxpert-web.mdzikurahman.workers.dev) |
 | **VeriChert** | Ethereum credential verification using Solidity and Merkle batching | 74% lower on-chain cost per credential in a testnet comparison · [Portfolio](https://ashiqulislam.vercel.app/#work) |
 | **GitQuest** | GitHub activity gamification, concurrent API requests with Go | 60% faster synchronization relative to sequential requests · [Portfolio](https://ashiqulislam.vercel.app/#work) |
-
-My portfolio also describes a separate MedXpert stack configuration with 15+ REST endpoints and cached requests below 50 ms. Those benchmarks are portfolio-reported and are not attributed to the linked PHP repository.
+| **Jomi Khata** | Mobile app for land records, rent collection and rent calculation | [Portfolio](https://ashiqulislam.vercel.app/#work) |
 
 ## Technical Skills
 
@@ -124,9 +123,9 @@ My portfolio also describes a separate MedXpert stack configuration with 15+ RES
 | **Graph ML & NLP** | GCN, GIN, graph link prediction, molecular features, BanglaBERT, transformer fine-tuning |
 | **Computer Vision & Time Series** | ResNet34, transfer learning, Isolation Forest, LSTM |
 | **Model Evaluation** | ROC-AUC, PR-AUC, precision, recall, weighted F1, confusion matrices, class imbalance, hyperparameter tuning |
-| **Backend & APIs** | FastAPI, Fastify, REST APIs, PostgreSQL, MySQL, Redis |
+| **Backend & APIs** | FastAPI, NestJS, TypeORM, REST APIs, PostgreSQL, MySQL, Redis |
 | **Frontend & Applications** | React, Next.js, Vue.js, Streamlit, Flutter |
-| **Cloud & Engineering Practices** | Docker, Kubernetes, GitHub Actions, Git, Oracle Cloud, AWS cloud foundations, pytest |
+| **Cloud & Engineering Practices** | Docker, Kubernetes, GitHub Actions, Git, Cloudflare Workers, Railway, AWS cloud foundations, pytest |
 | **Security & Blockchain** | ML-KEM-1024, ML-DSA-87, AES-256-GCM, liboqs, Solidity, Merkle trees |
 
 ## How I Approach Engineering
