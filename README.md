@@ -105,7 +105,7 @@ Try it: `pip install myshell-py` · Run: `myshell`
 | Project | Engineering focus | Reported outcome / evidence |
 | --- | --- | --- |
 | **eShakkhor** | Browser-based post-quantum signing with ML-DSA-87, ML-KEM-1024 and WebAssembly | Signing latency under 300 ms · [Portfolio](https://ashiqulislam.vercel.app/#work) |
-| **MedXpert** | Healthcare services, authentication, database-backed workflows and API development | [PHP/MySQL source](https://github.com/ASHQEELA/MedXpert_main_web) · [Web app](https://medxpert.infy.click/) |
+| **MedXpert** | Healthcare services, authentication, database-backed workflows and API development | [PHP/MySQL source](https://github.com/ASHQEELA/MedXpert_main_web) · [Web app-php](https://medxpert.infy.click/) · [Web app-ts](https://medxpert-web.mdzikurahman.workers.dev) |
 | **VeriChert** | Ethereum credential verification using Solidity and Merkle batching | 74% lower on-chain cost per credential in a testnet comparison · [Portfolio](https://ashiqulislam.vercel.app/#work) |
 | **GitQuest** | GitHub activity gamification, concurrent API requests with Go | 60% faster synchronization relative to sequential requests · [Portfolio](https://ashiqulislam.vercel.app/#work) |
 
