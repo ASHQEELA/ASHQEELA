@@ -37,18 +37,22 @@ I am particularly interested in **applied machine learning, biomedical AI, natur
 
 ## Selected AI & Machine Learning Projects
 
-### INDIGO - Graph Neural Networks for Drug–Drug Interaction Prediction
 
-**Undergraduate thesis · Graph ML · Biomedical AI**
+### INDIGO - AI-Powered Drug–Drug Interaction Research Platform
 
-- Developed four model iterations, progressing from a Graph Convolutional Network (GCN) baseline to a Graph Isomorphism Network (GIN) with attention-based pooling.
-- Used DrugBank v5.1, covering 11,107 drugs and 87 interaction types, with a drug-disjoint 70/15/15 split to evaluate generalization to unseen drugs.
-- Explored molecular features, negative sampling, and focal loss for imbalanced link prediction.
-- Best reported model: **0.9771 ROC-AUC** and **0.5410 PR-AUC**. Focal loss reduced the false-negative rate by a reported 18% relative to cross-entropy.
+**Graph Neural Networks . Cheminformatics . Full-stack engineering**
 
-**Technologies:** Python, PyTorch, PyTorch Geometric, GCN, GIN, Streamlit
+- DrugBank benchmark with 191,808 interaction records,
+  1,706 drugs, and 86 interaction classes.
+- Molecular graph representation using RDKit and PyTorch.
+- Reproducible ML pipeline with drug-disjoint evaluation.
+- Interactive molecular visualization and REST API.
+- Containerized cloud deployment on Render.
 
-**Evidence:** [Research overview and results](https://ashiqulislam.vercel.app/#work)
+**Technologies:** Python · PyTorch · GNN · RDKit · PyTDC ·
+FastAPI · React · TypeScript · Docker
+
+**Live:** [Live Demo](https://indigo-44d0.onrender.com/)
 
 ### Bengali Sentiment Classification - BanglaBERT
 
