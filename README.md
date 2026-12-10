@@ -40,7 +40,7 @@ I am particularly interested in **applied machine learning, biomedical AI, natur
 
 ### INDIGO - AI-Powered Drug–Drug Interaction Research Platform
 
-**Graph Neural Networks . Cheminformatics . Full-stack engineering**
+**Graph Neural Networks -- Cheminformatics -- Full-stack engineering**
 
 - DrugBank benchmark with 191,808 interaction records,
   1,706 drugs, and 86 interaction classes.
@@ -49,14 +49,14 @@ I am particularly interested in **applied machine learning, biomedical AI, natur
 - Interactive molecular visualization and REST API.
 - Containerized cloud deployment on Render.
 
-**Technologies:** Python · PyTorch · GNN · RDKit · PyTDC ·
-FastAPI · React · TypeScript · Docker
+**Technologies:** Python, PyTorch, GNN, RDKit, PyTDC,
+FastAPI, React, TypeScript, Docker
 
 **Live:** [Live Demo](https://indigo-44d0.onrender.com/)
 
 ### Bengali Sentiment Classification - BanglaBERT
 
-**Natural Language Processing · Transformer fine-tuning**
+**Natural Language Processing -- Transformer fine-tuning**
 
 - Fine-tuned BanglaBERT on 2,500+ labeled Bengali social media posts across three sentiment classes.
 - Compared training configurations and assessed classification errors using class-level metrics and a confusion matrix.
@@ -68,7 +68,7 @@ FastAPI · React · TypeScript · Docker
 
 ### FloraScan - Deep Learning Image Classification
 
-**Computer Vision · Transfer Learning · ML Application Development**
+**Computer Vision -- Transfer Learning -- ML Application Development**
 
 - Fine-tuned a pretrained ResNet34 for fine-grained classification on Oxford Flowers102.
 - Built a Streamlit interface that presents predictions and confidence scores.
@@ -80,7 +80,7 @@ FastAPI · React · TypeScript · Docker
 
 ### PredictaGPU - Predictive GPU Failure Detection
 
-**Time-Series ML · Anomaly Detection · Infrastructure Monitoring**
+**Time-Series ML -- Anomaly Detection -- Infrastructure Monitoring**
 
 - Combined Isolation Forest for anomalous GPU telemetry with LSTM-based time-to-failure estimation.
 - Designed a monitoring workflow for Kubernetes compute workloads, with a FastAPI service and live dashboard.
