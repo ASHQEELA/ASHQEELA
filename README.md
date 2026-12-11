@@ -76,7 +76,7 @@ FastAPI, React, TypeScript, Docker
 
 **Technologies:** Python, PyTorch, ResNet34, Streamlit, Plotly
 
-**Evidence:** [Source code](https://github.com/ASHQEELA/FloraScan) · [Evaluation summary](https://ashiqulislam.vercel.app/#work)
+**Evidence:** [Evaluation summary](https://ashiqulislam.vercel.app/#work)
 
 ### PredictaGPU - Predictive GPU Failure Detection
 
