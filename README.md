@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://ashiqulislam.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2E6B50?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/md-ashiqul-islam-bhuiyan-bb0901405"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/mdashiqulislam56"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
   <a href="mailto:mdashiqulislambhuiyan1@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
   <a href="https://pypi.org/project/myshell-py/"><img alt="PyPI package" src="https://img.shields.io/badge/PyPI-myshell--py-3775A9?style=for-the-badge&amp;logo=pypi&amp;logoColor=white" /></a>
 </p>
@@ -154,7 +154,7 @@ I am interested in opportunities where I can contribute to ML model development,
 
 <p align="left">
   <a href="https://ashiqulislam.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/md-ashiqul-islam-bhuiyan-bb0901405">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mdashiqulislam56">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:mdashiqulislambhuiyan1@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://github.com/ASHQEELA">GitHub</a>
 </p>
