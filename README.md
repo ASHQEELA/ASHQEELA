@@ -66,17 +66,22 @@ FastAPI, React, TypeScript, Docker
 
 **Evidence:** [Project methodology and results](https://ashiqulislam.vercel.app/#work)
 
-### FloraScan - Deep Learning Image Classification
+### FloraScan - Deep Learning model based Mobile app using both Online and Offline Image Classification 
 
 **Computer Vision -- Transfer Learning -- ML Application Development**
 
-- Fine-tuned a pretrained ResNet34 for fine-grained classification on Oxford Flowers102.
-- Built a Streamlit interface that presents predictions and confidence scores.
-- Reported **91.4% top-1 validation accuracy** across 102 classes and **under 120 ms per image** on CPU.
+- AI-powered flower recognition using MobileNetV3-Large.
+- On-device inference powered by ONNX Runtime.
+- Support for 102 Oxford Flowers102 categories.
+- Offline-first recognition.
+- FastAPI backend integration hosted on Render.
+- Firebase Authentication with Email/Password and Google Sign-In.
+- Botanical encyclopedia and English/Bangla assistant.
+- Personal garden and growth journal.
 
-**Technologies:** Python, PyTorch, ResNet34, Streamlit, Plotly
+**Technologies:** Python, PyTorch, ResNet34, Streamlit, Plotly, Firebase, FastAPI, Flutter, ONNX
 
-**Evidence:** [Evaluation summary](https://ashiqulislam.vercel.app/#work)
+**Evidence:** [Evaluation summary](https://ashiqulislam.vercel.app/#work) [Download the android app](https://github.com/ASHQEELA/FloraScan-Android/releases/tag/v1.0.0)
 
 ### PredictaGPU - Predictive GPU Failure Detection
 
