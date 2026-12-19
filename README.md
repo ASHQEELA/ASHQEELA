@@ -74,7 +74,7 @@ FastAPI, React, TypeScript, Docker
 - On-device inference powered by ONNX Runtime.
 - Support for 102 Oxford Flowers102 categories.
 - Offline-first recognition.
-- FastAPI backend integration hosted on Render.
+- FastAPI backend integration for online flower recognition.
 - Firebase Authentication with Email/Password and Google Sign-In.
 - Botanical encyclopedia and English/Bangla assistant.
 - Personal garden and growth journal.
