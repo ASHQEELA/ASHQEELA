@@ -66,7 +66,7 @@ FastAPI, React, TypeScript, Docker
 
 **Evidence:** [Project methodology and results](https://ashiqulislam.vercel.app/#work)
 
-### FloraScan - Deep Learning model based Mobile app using both Online and Offline Image Classification 
+### FloraScan - AI-powered flower recognition and botanical reference mobile app
 
 **Computer Vision -- Transfer Learning -- ML Application Development**
 
