@@ -81,7 +81,7 @@ FastAPI, React, TypeScript, Docker
 
 **Technologies:** Python, PyTorch, ResNet34, Streamlit, Plotly, Firebase, FastAPI, Flutter, ONNX
 
-**Evidence:** [Evaluation summary](https://ashiqulislam.vercel.app/#work) · [See the latest release](https://github.com/ASHQEELA/FloraScan-Android/releases) · [Download the latest android app](https://github.com/ASHQEELA/FloraScan-Android/releases/download/v1.0.3/FloraScan-1.0.3-arm64-v8a-release.apk)
+**Evidence:** [Evaluation summary](https://ashiqulislam.vercel.app/#work) · [See the latest release](https://github.com/ASHQEELA/FloraScan-Android/releases/latest) · [Download the latest android app](https://github.com/ASHQEELA/FloraScan-Android/releases/download/v1.0.3/FloraScan-1.0.3-arm64-v8a-release.apk)
 
 ### PredictaGPU - Predictive GPU Failure Detection
 
