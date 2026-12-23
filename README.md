@@ -117,7 +117,7 @@ Try it: `pip install myshell-py` · Run: `myshell`
 | **MedXpert** | Healthcare platform for Bangladesh. PHP and MySQL first version, rebuilt in TypeScript with NestJS, Next.js 15, PostgreSQL and Redis | 167 API routes, 193 end-to-end tests, live chat over SSE · [PHP source](https://github.com/ASHQEELA/MedXpert_main_web) · [Live (PHP)](https://medxpert.infy.click/) · [Live (TypeScript)](https://medxpert-web.mdzikurahman.workers.dev) |
 | **VeriChert** | Ethereum credential verification using Solidity and Merkle batching | 74% lower on-chain cost per credential in a testnet comparison · [Portfolio](https://ashiqulislam.vercel.app/#work) |
 | **GitQuest** | GitHub activity gamification, concurrent API requests with Go | 60% faster synchronization relative to sequential requests · [Portfolio](https://ashiqulislam.vercel.app/#work) |
-| **Jomi Khata** | Mobile app for land records, rent collection and rent calculation | [See the latest releases](https://github.com/ASHQEELA/jomi_khata_android/releases) · [Download the android app](https://github.com/ASHQEELA/jomi_khata_android/releases/download/v1.0.7/jomi_khata-1.0.7.apk) |
+| **Jomi Khata** | Mobile app for land records, rent collection and rent calculation | [See the latest releases](https://github.com/ASHQEELA/jomi_khata_android/releases/latest) · [Download the android app](https://github.com/ASHQEELA/jomi_khata_android/releases/download/v1.0.9/jomi_khata-1.0.9.apk) |
 
 ## Technical Skills
 
