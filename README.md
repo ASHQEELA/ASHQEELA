@@ -38,7 +38,7 @@ I am particularly interested in **applied machine learning, biomedical AI, natur
 ## Selected AI & Machine Learning Projects
 
 
-### INDIGO - AI-Powered Drug–Drug Interaction Research Platform
+### INDIGO - AI-Powered Drug-Drug Interaction Research Platform
 
 **Graph Neural Networks -- Cheminformatics -- Full-stack engineering**
 
@@ -81,7 +81,7 @@ FastAPI, React, TypeScript, Docker
 
 **Technologies:** Python, PyTorch, ResNet34, Streamlit, Plotly, Firebase, FastAPI, Flutter, ONNX
 
-**Evidence:** [Evaluation summary](https://ashiqulislam.vercel.app/#work) · [See the latest release](https://github.com/ASHQEELA/FloraScan-Android/releases/latest) · [Download the latest android app](https://github.com/ASHQEELA/FloraScan-Android/releases/download/v1.0.7/FloraScan-1.0.7-arm64-v8a-release.apk)
+**Evidence:** [Evaluation summary](https://ashiqulislam.vercel.app/#work) · [See the latest release](https://github.com/ASHQEELA/FloraScan-Android/releases/latest) · [Download the latest android app](https://github.com/ASHQEELA/FloraScan-Android/releases/download/v1.0.8/FloraScan-1.0.8-arm64-v8a-release.apk)
 
 ### PredictaGPU - Predictive GPU Failure Detection
 
@@ -105,7 +105,7 @@ A Unix-style command interpreter with pipelines, redirection, scripting, control
 
 **Technologies:** Python, pytest, GitHub Actions, PyPI
 
-**Evidence:** [Source code](https://github.com/ASHQEELA/myshell) · [PyPI](https://pypi.org/project/myshell-py/) · [Documentation](https://myshelldocs.vercel.app/) · [CI workflows](https://github.com/ASHQEELA/myshell/actions)
+**Evidence:** [Source code](https://github.com/ASHQEELA/myshell) -- [PyPI](https://pypi.org/project/myshell-py/) -- [Documentation](https://ashqeela.github.io/myshell_docs/) -- [CI workflows](https://github.com/ASHQEELA/myshell/actions)
 
 Try it: `pip install myshell-py` · Run: `myshell`
 
@@ -117,7 +117,7 @@ Try it: `pip install myshell-py` · Run: `myshell`
 | **MedXpert** | Healthcare platform for Bangladesh. PHP and MySQL first version, rebuilt in TypeScript with NestJS, Next.js 15, PostgreSQL and Redis | 167 API routes, 193 end-to-end tests, live chat over SSE · [PHP source](https://github.com/ASHQEELA/MedXpert_main_web) · [Live (PHP)](https://medxpert.infy.click/) · [Live (TypeScript)](https://medxpert-web.mdzikurahman.workers.dev) |
 | **VeriChert** | Ethereum credential verification using Solidity and Merkle batching | 74% lower on-chain cost per credential in a testnet comparison · [Portfolio](https://ashiqulislam.vercel.app/#work) |
 | **GitQuest** | GitHub activity gamification, concurrent API requests with Go | 60% faster synchronization relative to sequential requests · [Portfolio](https://ashiqulislam.vercel.app/#work) |
-| **Jomi Khata** | Mobile app for land records, rent collection and rent calculation | [See the latest releases](https://github.com/ASHQEELA/jomi_khata_android/releases/latest) · [Download the android app](https://github.com/ASHQEELA/jomi_khata_android/releases/download/v1.0.14/jomi_khata-1.0.14.apk) |
+| **Jomi Khata** | Mobile app for land records, rent collection and rent calculation | [See the latest releases](https://github.com/ASHQEELA/jomi_khata_android/releases/latest) · [Download the android app](https://github.com/ASHQEELA/jomi_khata_android/releases/download/v1.0.15/jomi_khata-1.0.15.apk) |
 
 ## Technical Skills
 
